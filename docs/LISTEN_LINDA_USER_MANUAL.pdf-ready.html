@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listen Linda - User Manual</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 1in;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 100%;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 3px solid #ff4757;
+            margin-bottom: 30px;
+        }
+        
+        .header h1 {
+            color: #ff4757;
+            font-size: 32px;
+            margin: 0;
+        }
+        
+        .header .subtitle {
+            color: #666;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+        
+        .toc {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        
+        .toc h2 {
+            margin-top: 0;
+            color: #ff4757;
+            font-size: 20px;
+        }
+        
+        .toc ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .toc li {
+            margin: 8px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .toc li:before {
+            content: "•";
+            color: #ff4757;
+            position: absolute;
+            left: 0;
+        }
+        
+        .toc a {
+            color: #333;
+            text-decoration: none;
+        }
+        
+        .toc a:hover {
+            color: #ff4757;
+        }
+        
+        h2 {
+            color: #ff4757;
+            font-size: 24px;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #eee;
+        }
+        
+        h3 {
+            color: #555;
+            font-size: 18px;
+            margin-top: 30px;
+            margin-bottom: 10px;
+        }
+        
+        h4 {
+            color: #666;
+            font-size: 16px;
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+        
+        p {
+            margin: 10px 0;
+        }
+        
+        .note {
+            background: #fff3f3;
+            border-left: 4px solid #ff4757;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .note strong {
+            color: #ff4757;
+        }
+        
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+        }
+        
+        pre {
+            background: #2f3542;
+            color: #fff;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin: 15px 0;
+        }
+        
+        pre code {
+            background: none;
+            padding: 0;
+            color: #fff;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+        
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        
+        th {
+            background: #ff4757;
+            color: white;
+            font-weight: 600;
+        }
+        
+        tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+        
+        ul, ol {
+            margin: 10px 0 10px 30px;
+        }
+        
+        li {
+            margin: 5px 0;
+        }
+        
+        .feature-box {
+            background: #fff;
+            border: 2px solid #ff4757;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .feature-box h4 {
+            color: #ff4757;
+            margin-top: 0;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 2px solid #eee;
+            color: #999;
+            font-size: 12px;
+        }
+        
+        .section {
+            page-break-inside: avoid;
+        }
+        
+        .keyword-tag {
+            display: inline-block;
+            background: #ff4757;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-size: 12px;
+            margin: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>Listen Linda</h1>
+            <div class="subtitle">Complete User Manual & Reference Guide</div>
+            <div class="subtitle">Version 1.0 | March 2026</div>
+        </div>
+        
+        <!-- Table of Contents -->
+        <div class="toc">
+            <h2>📑 Table of Contents</h2>
+            <ul>
+                <li><a href="#intro">Introduction</a></li>
+                <li><a href="#getting-started">Getting Started</a></li>
+                <li><a href="#tip-menu">Tip Menu Mode</a></li>
+                <li><a href="#obs-overlay">OBS Overlay Mode</a></li>
+                <li><a href="#profile-mode">Profile Mode</a></li>
+                <li><a href="#quick-tools">Quick Tools</a></li>
+                <li><a href="#ai-sidekick">AI Virtual Sidekick</a></li>
+                <li><a href="#trends">Trend Monitoring</a></li>
+                <li><a href="#scripts">Script Generation</a></li>
+                <li><a href="#apps">Popular Apps Guide</a></li>
+                <li><a href="#best-practices">Best Practices</a></li>
+                <li><a href="#troubleshooting">Troubleshooting</a></li>
+            </ul>
+        </div>
+        
+        <!-- Introduction Section -->
+        <div class="section" id="intro">
+            <h2>🎯 Introduction</h2>
+            <p><strong>Listen Linda</strong> is an all-in-one content generation tool for streamers on platforms like Chaturbate, Stripchat, OnlyFans, and more.</p>
+            
+            <div class="feature-box">
+                <h4>✨ What Makes Listen Linda Unique?</h4>
+                <ul>
+                    <li><strong>AI-Powered Generation</strong> - Smart keyword matching for instant content</li>
+                    <li><strong>Multiple Output Types</strong> - Menus, goals, topics, games in one click</li>
+                    <li><strong>OBS Integration</strong> - Browser source overlays ready to use</li>
+                    <li><strong>Popular Apps Guide</strong> - Step-by-step instructions for top 15 apps</li>
+                    <li><strong>Cross-Platform Support</strong> - Works with Chaturbate, Stripchat, and more</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Getting Started Section -->
+        <div class="section" id="getting-started">
+            <h2>🚀 Getting Started</h2>
+            
+            <h3>Accessing the Application</h3>
+            <p>1. Open your web browser</p>
+            <p>2. Navigate to: <code>http://localhost:3000</code> (local) or your hosted URL</p>
+            <p>3. The home page displays with the mode selector</p>
+            
+            <h3>System Requirements</h3>
+            <ul>
+                <li>Modern web browser (Chrome, Firefox, Edge, Safari)</li>
+                <li>For OBS overlays: OBS Studio 28.0+ (with built-in browser source)</li>
+                <li>Stable internet connection</li>
+            </ul>
+            
+            <div class="note">
+                <strong>💡 First Time Setup:</strong>
+                <ul>
+                    <li>Bookmark the application for quick access</li>
+                    <li>Explore each mode to understand available features</li>
+                    <li>Test the overlay by creating a simple menu and adding to OBS</li>
+                    <li>Bookmark the reference page for quick app lookup</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Tip Menu Mode Section -->
+        <div class="section" id="tip-menu">
+            <h2>📋 Tip Menu Mode</h2>
+            
+            <h3>Purpose</h3>
+            <p>Generate tip menus, goals, room topics, and game suggestions.</p>
+            
+            <h3>How to Use</h3>
+            <ol>
+                <li>Type a short prompt describing your stream theme</li>
+                <li>Click <strong>"GENERATE MENU + GOALS + TOPIC"</strong></li>
+                <li>Review the generated content (Tip Menu, Goals, Room Topic, Suggested Games)</li>
+                <li>Edit any items by clicking on them directly</li>
+                <li>Use <strong>+Add</strong> buttons to add more items</li>
+                <li>Click <strong>COPY</strong> to copy for your app</li>
+            </ol>
+            
+            <h3>Example Prompts</h3>
+            <table>
+                <tr>
+                    <th>Prompt</th>
+                    <th>What It Generates</th>
+                </tr>
+                <tr>
+                    <td><code>bbc late night stream</code></td>
+                    <td>BBC-themed menu with late night vibe</td>
+                </tr>
+                <tr>
+                    <td><code>shibari with pole dancing</code></td>
+                    <td>Bondage + dance themed content</td>
+                </tr>
+                <tr>
+                    <td><code>gaming with toys</code></td>
+                    <td>Gaming + toy play combination</td>
+                </tr>
+            </table>
+            
+            <h3>Quick Presets</h3>
+            <p>Use preset buttons for instant menu generation:</p>
+            <ul>
+                <li><strong>ChetLafare</strong> - Standard template</li>
+                <li><strong>Buny</strong> - Bunny-themed content</li>
+                <li><strong>Ultrabot</strong> - Tech/gaming theme</li>
+                <li><strong>Bbc</strong>, <strong>Shibari</strong>, <strong>Feet</strong>, etc.</li>
+            </ul>
+        </div>
+        
+        <!-- OBS Overlay Section -->
+        <div class="section" id="obs-overlay">
+            <h2>🖥️ OBS Overlay Mode</h2>
+            
+            <h3>Purpose</h3>
+            <p>Create browser-source overlays for OBS/streaming software.</p>
+            
+            <h3>Step-by-Step Setup</h3>
+            <ol>
+                <li>Click <strong>"Overlay Mode"</strong> on the home page</li>
+                <li>Create your menu using the editor</li>
+                <li>Select a visual theme (Dark, Neon, Minimal, Luxury)</li>
+                <li>Click <strong>"Copy Overlay URL"</strong></li>
+                <li>In OBS:
+                    <ul>
+                        <li>Click <strong>+</strong> under Sources</li>
+                        <li>Select <strong>Browser</strong></li>
+                        <li>Paste the URL</li>
+                        <li>Set dimensions (350px width, 500px height)</li>
+                        <li>Position on right side of screen</li>
+                    </ul>
+                </li>
+            </ol>
+            
+            <h3>Overlay Themes</h3>
+            <table>
+                <tr>
+                    <th>Theme</th>
+                    <th>Description</th>
+                    <th>Best For</th>
+                </tr>
+                <tr>
+                    <td>Dark</td>
+                    <td>Default, professional look</td>
+                    <td>General use</td>
+                </tr>
+                <tr>
+                    <td>Neon</td>
+                    <td>Cyberpunk/gaming aesthetic</td>
+                    <td>Gaming streams</td>
+                </tr>
+                <tr>
+                    <td>Minimal</td>
+                    <td>Clean white design</td>
+                    <td>Professional streams</td>
+                </tr>
+                <tr>
+                    <td>Luxury</td>
+                    <td>Gold accents, VIP feel</td>
+                    <td>Exclusive content</td>
+                </tr>
+            </table>
+        </div>
+        
+        <!-- Profile Mode Section -->
+        <div class="section" id="profile-mode">
+            <h2>🎨 Profile Mode</h2>
+            
+            <h3>Purpose</h3>
+            <p>Generate HTML profiles for Chaturbate and other platforms.</p>
+            
+            <h3>How to Use</h3>
+            <ol>
+                <li>Click <strong>"Profile Mode"</strong> on the home page</li>
+                <li>Select a theme (Dark, Neon, Pastel, Luxury)</li>
+                <li>Choose sections: About Me, Rules, Schedule</li>
+                <li>Add social media links</li>
+                <li>Add Amazon Wishlist link</li>
+                <li>Click <strong>"Copy Profile HTML"</strong></li>
+                <li>Paste into Chaturbate "About Me" field</li>
+            </ol>
+        </div>
+        
+        <!-- Quick Tools Section -->
+        <div class="section" id="quick-tools">
+            <h2>⚡ Quick Tools</h2>
+            
+            <h3>Features</h3>
+            <table>
+                <tr>
+                    <th>Tool</th>
+                    <th>Description</th>
+                </tr>
+                <tr>
+                    <td>Visual Themes</td>
+                    <td>6 pre-built themes to preview</td>
+                </tr>
+                <tr>
+                    <td>Random Menu</td>
+                    <td>Generate "lucky dip" menus with one price</td>
+                </tr>
+                <tr>
+                    <td>Batch Export</td>
+                    <td>Convert multiple items to various formats</td>
+                </tr>
+            </table>
+            
+            <h3>Random Menu Use</h3>
+            <ol>
+                <li>Set price per item</li>
+                <li>Select number of items (5, 7, 10, 12, or 15)</li>
+                <li>Click "Generate Random Menu"</li>
+                <li>Use for games during stream</li>
+            </ol>
+        </div>
+        
+        <!-- AI Features Section -->
+        <div class="section" id="ai-sidekick">
+            <h2>🤖 AI Virtual Sidekick</h2>
+            
+            <h3>Purpose</h3>
+            <p>Chat automation, sentiment analysis, trigger responses.</p>
+            
+            <h3>Features</h3>
+            
+            <h4>1. Virtual Host</h4>
+            <ul>
+                <li>Pre-configured responses for common viewer interactions</li>
+                <li>Greetings, tip acknowledgments, FAQ answers</li>
+                <li>Customizable response text</li>
+            </ul>
+            
+            <h4>2. Sentiment Analysis</h4>
+            <ul>
+                <li>Toggle negative sentiment detection</li>
+                <li>Spam filtering (repeated messages, excessive CAPS)</li>
+                <li>Auto-timeout options</li>
+            </ul>
+            
+            <h4>3. Trigger Responses</h4>
+            <p>Add custom keyword-response pairs with Python code export.</p>
+            <pre><code>hello → "Hey there! Thanks for stopping by! 💕"
+tip → "OMG thank you SO much! You're the best!"</code></pre>
+        </div>
+        
+        <!-- Trend Monitoring Section -->
+        <div class="section" id="trends">
+            <h2>📈 Trend Monitoring</h2>
+            
+            <h3>Purpose</h3>
+            <p>Track popular topics and analyze competitors.</p>
+            
+            <h3>Features</h3>
+            
+            <h4>1. Niche Selection</h4>
+            <p>Gaming, IRL, Fitness, Beauty, Adult, Music - see trending topics within each niche.</p>
+            
+            <h4>2. Trending Topics</h4>
+            <ul>
+                <li>Searchable list with trend percentages</li>
+                <li>Competition level indicators</li>
+                <li>Copy list for content planning</li>
+            </ul>
+            
+            <h4>3. Competitor Analysis</h4>
+            <ul>
+                <li>Track other streamers' content style</li>
+                <li>Best streaming times</li>
+                <li>Follower counts and avg viewers</li>
+            </ul>
+            
+            <h4>4. Content Opportunities</h4>
+            <p>AI-generated content ideas based on trends and gaps in competitor coverage.</p>
+        </div>
+        
+        <!-- Script Generation Section -->
+        <div class="section" id="scripts">
+            <h2>📝 Script Generation</h2>
+            
+            <h3>Purpose</h3>
+            <p>Create hooks, outlines, and scripts for content.</p>
+            
+            <h3>Features</h3>
+            
+            <h4>1. Hook Templates</h4>
+            <ul>
+                <li><strong>Curiosity:</strong> "What happens when I..."</li>
+                <li><strong>Challenge:</strong> "Can I achieve..."</li>
+                <li><strong>Tease:</strong> "I've got a SPECIAL surprise..."</li>
+                <li><strong>Direct:</strong> "Hey everyone! Welcome!"</li>
+            </ul>
+            
+            <h4>2. Random Outline Generator</h4>
+            <p>Gaming, Just Chatting, and Fitness stream outlines with mix-and-match segments.</p>
+            
+            <h4>3. Content Segments</h4>
+            <ul>
+                <li>Opening hooks (2-3 min)</li>
+                <li>Mid-stream segments (5-10 min)</li>
+                <li>Closing/CTA (2-3 min)</li>
+                <li>Donation reactions</li>
+                <li>Gameplay commentary</li>
+            </ul>
+        </div>
+        
+        <!-- Popular Apps Section -->
+        <div class="section" id="apps">
+            <h2>📱 Popular Apps Guide</h2>
+            
+            <h3>Dorothy's UltraApp</h3>
+            <p><strong>Format:</strong> <code>tokens|action</code> (one per line)</p>
+            <pre><code>50|Flash Tits
+100|Spank Ass
+150|Use Toy
+200|Get Naked</code></pre>
+            
+            <h3>CrazyGoal</h3>
+            <p><strong>Format:</strong> <code>target|reward</code> (one per line)</p>
+            <pre><code>500|Get Naked!
+1000|Oil Show
+2000|Cum Show</code></pre>
+            
+            <h3>Ticket Show</h3>
+            <p>Set ticket price in app settings, viewers pay once to access show.</p>
+            
+            <h3>Lovense Integration</h3>
+            <ol>
+                <li>Download Lovense Connect app</li>
+                <li>Pair toy via Bluetooth</li>
+                <li>Add Lovense app on Chaturbate</li>
+                <li>Enter connection code</li>
+            </ol>
+        </div>
+        
+        <!-- Best Practices Section -->
+        <div class="section" id="best-practices">
+            <h2>✅ Best Practices</h2>
+            
+            <h3>Menu Optimization</h3>
+            <table>
+                <tr>
+                    <th>Price Tier</th>
+                    <th>Actions</th>
+                </tr>
+                <tr>
+                    <td>20-30</td>
+                    <td>Small actions (flash, thank you)</td>
+                </tr>
+                <tr>
+                    <td>50-100</td>
+                    <td>Medium actions (spank, toy play)</td>
+                </tr>
+                <tr>
+                    <td>150-250</td>
+                    <td>Large actions (naked, anal)</td>
+                </tr>
+                <tr>
+                    <td>500+</td>
+                    <td>Premium actions (cum show, private)</td>
+                </tr>
+            </table>
+            
+            <h3>Item Count Guidelines</h3>
+            <ul>
+                <li><strong>10-15 items:</strong> Good for beginners</li>
+                <li><strong>15-25 items:</strong> Standard</li>
+                <li><strong>25+ items:</strong> Advanced menus</li>
+            </ul>
+            
+            <h3>Stream Timing</h3>
+            <ul>
+                <li><strong>Peak Hours:</strong> 8 PM - 2 AM EST</li>
+                <li><strong>Late Night:</strong> 10 PM - 3 AM (higher engagement)</li>
+                <li><strong>Weekends:</strong> More flexible, higher traffic</li>
+            </ul>
+            
+            <h3>Engagement Tips</h3>
+            <ol>
+                <li>Acknowledge every tip (even small ones)</li>
+                <li>Use chat responses to keep conversation flowing</li>
+                <li>Rotate games every 30-45 minutes</li>
+                <li>Set stretch goals for longer streams</li>
+                <li>Tease upcoming goals to build anticipation</li>
+            </ol>
+        </div>
+        
+        <!-- Troubleshooting Section -->
+        <div class="section" id="troubleshooting">
+            <h2>🔧 Troubleshooting</h2>
+            
+            <h3>Common Issues</h3>
+            
+            <div class="note">
+                <strong>Issue:</strong> Menu not appearing in app<br>
+                <strong>Solution:</strong> Check format (tokens|action), ensure items on separate lines
+            </div>
+            
+            <div class="note">
+                <strong>Issue:</strong> Overlay not showing in OBS<br>
+                <strong>Solution:</strong> Check URL is correct, enable "Refresh browser when scene active"
+            </div>
+            
+            <div class="note">
+                <strong>Issue:</strong> Goals not tracking<br>
+                <strong>Solution:</strong> Verify app is connected, check goal amounts are realistic
+            </div>
+            
+            <div class="note">
+                <strong>Issue:</strong> Profile HTML not working<br>
+                <strong>Solution:</strong> Paste into "About Me" field only, save changes after pasting
+            </div>
+        </div>
+        
+        <!-- Keywords Quick Reference -->
+        <div class="section">
+            <h2>🔑 Keywords Quick Reference (50+ Keywords)</h2>
+            
+            <h3>Core Keywords (for content generation)</h3>
+            <p>
+                <span class="keyword-tag">bbc</span>
+                <span class="keyword-tag">shibari</span>
+                <span class="keyword-tag">gaming</span>
+                <span class="keyword-tag">fitness</span>
+                <span class="keyword-tag">feet</span>
+                <span class="keyword-tag">anal</span>
+                <span class="keyword-tag">toys</span>
+                <span class="keyword-tag">lovense</span>
+                <span class="keyword-tag">squirt</span>
+                <span class="keyword-tag">late night</span>
+            </p>
+            
+            <h3>Appearance Keywords</h3>
+            <p>
+                <span class="keyword-tag">petite</span>
+                <span class="keyword-tag">brunette</span>
+                <span class="keyword-tag">blonde</span>
+                <span class="keyword-tag">redhead</span>
+                <span class="keyword-tag">ginger</span>
+                <span class="keyword-tag">curvy</span>
+                <span class="keyword-tag">bbw</span>
+                <span class="keyword-tag">skinny</span>
+                <span class="keyword-tag">fit</span>
+                <span class="keyword-tag">muscle</span>
+                <span class="keyword-tag">natural</span>
+                <span class="keyword-tag">tattoo</span>
+                <span class="keyword-tag">hairy</span>
+                <span class="keyword-tag">shaved</span>
+                <span class="keyword-tag">piercings</span>
+            </p>
+            
+            <h3>Ethnicity & Region Keywords</h3>
+            <p>
+                <span class="keyword-tag">latina</span>
+                <span class="keyword-tag">asian</span>
+                <span class="keyword-tag">ebony</span>
+                <span class="keyword-tag">latino</span>
+                <span class="keyword-tag">german</span>
+                <span class="keyword-tag">mixed</span>
+                <span class="keyword-tag">ethnic</span>
+                <span class="keyword-tag">exotic</span>
+            </p>
+            
+            <h3>Action Keywords</h3>
+            <p>
+                <span class="keyword-tag">squirt</span>
+                <span class="keyword-tag">anal</span>
+                <span class="keyword-tag">cumshow</span>
+                <span class="keyword-tag">blowjob</span>
+                <span class="keyword-tag">deepthroat</span>
+                <span class="keyword-tag">tease</span>
+                <span class="keyword-tag">twerk</span>
+                <span class="keyword-tag">masturbate</span>
+                <span class="keyword-tag">orgasm</span>
+                <span class="keyword-tag">fuckpussy</span>
+            </p>
+            
+            <h3>Fetish Keywords</h3>
+            <p>
+                <span class="keyword-tag">bdsm</span>
+                <span class="keyword-tag">bondage</span>
+                <span class="keyword-tag">findom</span>
+                <span class="keyword-tag">cosplay</span>
+                <span class="keyword-tag">pantyhose</span>
+                <span class="keyword-tag">stockings</span>
+                <span class="keyword-tag">heels</span>
+                <span class="keyword-tag">ahegao</span>
+                <span class="keyword-tag">watersports</span>
+                <span class="keyword-tag">cuckold</span>
+            </p>
+            
+            <h3>Roleplay Keywords</h3>
+            <p>
+                <span class="keyword-tag">maid</span>
+                <span class="keyword-tag">nurse</span>
+                <span class="keyword-tag">teacher</span>
+                <span class="keyword-tag">schoolgirl</span>
+                <span class="keyword-tag">secretary</span>
+                <span class="keyword-tag">police</span>
+                <span class="keyword-tag">doctor</span>
+                <span class="keyword-tag">daddy</span>
+                <span class="keyword-tag">mistress</span>
+                <span class="keyword-tag">sissy</span>
+            </p>
+            
+            <h3>Performance Keywords</h3>
+            <p>
+                <span class="keyword-tag">private</span>
+                <span class="keyword-tag">pvt</span>
+                <span class="keyword-tag">c2c</span>
+                <span class="keyword-tag">joi</span>
+                <span class="keyword-tag">lovense</span>
+                <span class="keyword-tag">lush</span>
+                <span class="keyword-tag">smoking</span>
+                <span class="keyword-tag">dildo</span>
+                <span class="keyword-tag">fuckmachine</span>
+                <span class="keyword-tag">vibrator</span>
+            </p>
+            
+            <h3>Relationship Keywords</h3>
+            <p>
+                <span class="keyword-tag">girlfriend</span>
+                <span class="keyword-tag">gfe</span>
+                <span class="keyword-tag">couple</span>
+                <span class="keyword-tag">lesbian</span>
+                <span class="keyword-tag">daddysgirl</span>
+                <span class="keyword-tag">submissive</span>
+                <span class="keyword-tag">dominant</span>
+            </p>
+            
+            <h3>Age Keywords</h3>
+            <p>
+                <span class="keyword-tag">teen</span>
+                <span class="keyword-tag">milf</span>
+                <span class="keyword-tag">mature</span>
+                <span class="keyword-tag">young</span>
+                <span class="keyword-tag">18</span>
+                <span class="keyword-tag">19</span>
+                <span class="keyword-tag">20</span>
+            </p>
+            
+            <h3>Aesthetic Keywords</h3>
+            <p>
+                <span class="keyword-tag">goth</span>
+                <span class="keyword-tag">softgirl</span>
+                <span class="keyword-tag">egirl</span>
+                <span class="keyword-tag">alt</span>
+                <span class="keyword-tag">kawaii</span>
+                <span class="keyword-tag">pastel</span>
+                <span class="keyword-tag">pink</span>
+                <span class="keyword-tag">cute</span>
+            </p>
+            
+            <h3>Special Event Keywords</h3>
+            <p>
+                <span class="keyword-tag">halloween</span>
+                <span class="keyword-tag">christmas</span>
+                <span class="keyword-tag">birthday</span>
+                <span class="keyword-tag">new</span>
+                <span class="keyword-tag">holiday</span>
+            </p>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <p><strong>Listen Linda User Manual</strong></p>
+            <p>Version 1.0 | March 2026</p>
+            <p>Created for streamers, by streamers</p>
+        </div>
+    </div>
+</body>
+</html>
